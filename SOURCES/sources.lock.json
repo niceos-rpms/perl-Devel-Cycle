@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "Devel-Cycle-1.12.tar.gz",
+      "gost12": "e8fd1d44d4a96a31a4914021f17e7c91e1336bd61f88020bb10afc85c88b03bc",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Devel-Cycle-1.12.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-Cycle-1.12.tar.gz",
+      "sha256": "fd3365c4d898b2b2bddbb78a46d507a18cca8490a290199547dab7f1e7390bc2",
+      "size": 7276,
+      "token": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-Cycle-1.12.tar.gz",
+      "wanted": "Devel-Cycle-1.12.tar.gz"
+    },
+    {
+      "dst_name": "Devel-Cycle-1.11-512.patch",
+      "gost12": "a44e083de0988b7f61a2f5c63a04c315c02f9b208074f7f047db10d08eae5aa2",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Devel-Cycle-1.11-512.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-Cycle/raw/rawhide/f/Devel-Cycle-1.11-512.patch",
+      "sha256": "532aacf4d7955df6f5b791f77a6ceeef13ccd25b76d7db81b1fa3abb95016ba8",
+      "size": 668,
+      "token": "https://src.fedoraproject.org/rpms/perl-Devel-Cycle/raw/rawhide/f/Devel-Cycle-1.11-512.patch",
+      "wanted": "Devel-Cycle-1.11-512.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Devel-Cycle",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.12-1",
+    "name": "perl-Devel-Cycle",
+    "release": "1",
+    "version": "1.12"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Devel-Cycle.spec",
+    "gost12": "63c7c0778a8d60296623a93efffd7c99b3fd0899d80d63b1438ca7e3ea2fd14f",
+    "preprocessed_sha256": "9f42018d86dde2d7ae076da4caf9977104f11201c6dd00f542a18596806673c6",
+    "sha256": "b71a2bc4ce2174e769644b8c8d976469497d13d0560f0710ea8b0864ca2c7b6d"
+  }
+}

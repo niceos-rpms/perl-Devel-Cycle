@@ -1,0 +1,124 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-devel-cycle:perl-devel-cycle:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker)",
+      "perl(PadWalker) >= 1.0",
+      "perl(Scalar::Util)",
+      "perl(Test::More)",
+      "perl(constant)",
+      "perl(overload)",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(PadWalker) >= 1.0"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Devel-Cycle@1.12-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8eae6bcf7c79f487c05676e02298c82cbfa366507b203fb4d297c77acb5f0f72",
+  "metadata_format": 2,
+  "package_dir": "perl-Devel-Cycle",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Devel-Cycle.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Devel-Cycle-1.12.tar.gz",
+        "gost12": "e8fd1d44d4a96a31a4914021f17e7c91e1336bd61f88020bb10afc85c88b03bc",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Devel-Cycle-1.12.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-Cycle-1.12.tar.gz",
+        "sha256": "fd3365c4d898b2b2bddbb78a46d507a18cca8490a290199547dab7f1e7390bc2",
+        "size": 7276,
+        "token": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-Cycle-1.12.tar.gz",
+        "wanted": "Devel-Cycle-1.12.tar.gz"
+      },
+      {
+        "dst_name": "Devel-Cycle-1.11-512.patch",
+        "gost12": "a44e083de0988b7f61a2f5c63a04c315c02f9b208074f7f047db10d08eae5aa2",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Devel-Cycle-1.11-512.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-Devel-Cycle/raw/rawhide/f/Devel-Cycle-1.11-512.patch",
+        "sha256": "532aacf4d7955df6f5b791f77a6ceeef13ccd25b76d7db81b1fa3abb95016ba8",
+        "size": 668,
+        "token": "https://src.fedoraproject.org/rpms/perl-Devel-Cycle/raw/rawhide/f/Devel-Cycle-1.11-512.patch",
+        "wanted": "Devel-Cycle-1.11-512.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.12-1",
+    "gost12": "63c7c0778a8d60296623a93efffd7c99b3fd0899d80d63b1438ca7e3ea2fd14f",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Devel-Cycle",
+    "preprocessed_sha256": "9f42018d86dde2d7ae076da4caf9977104f11201c6dd00f542a18596806673c6",
+    "release": "1",
+    "sha256": "b71a2bc4ce2174e769644b8c8d976469497d13d0560f0710ea8b0864ca2c7b6d",
+    "summary": "Find memory cycles in objects",
+    "url": "https://metacpan.org/release/Devel-Cycle",
+    "version": "1.12"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

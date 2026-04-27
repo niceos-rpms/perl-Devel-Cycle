@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-Cycle"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-Cycle",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-Cycle"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b71a2bc4ce2174e769644b8c8d976469497d13d0560f0710ea8b0864ca2c7b6d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8eae6bcf7c79f487c05676e02298c82cbfa366507b203fb4d297c77acb5f0f72"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-Cycle@1.12-1",
+      "type": "library",
+      "version": "1.12-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fd3365c4d898b2b2bddbb78a46d507a18cca8490a290199547dab7f1e7390bc2"
+        }
+      ],
+      "name": "Devel-Cycle-1.12.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Devel/Devel-Cycle-1.12.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-Cycle-1.12.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "532aacf4d7955df6f5b791f77a6ceeef13ccd25b76d7db81b1fa3abb95016ba8"
+        }
+      ],
+      "name": "Devel-Cycle-1.11-512.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Devel-Cycle/raw/rawhide/f/Devel-Cycle-1.11-512.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-Cycle-1.11-512.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-Cycle"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-Cycle",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-Cycle"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.12-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b71a2bc4ce2174e769644b8c8d976469497d13d0560f0710ea8b0864ca2c7b6d"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8eae6bcf7c79f487c05676e02298c82cbfa366507b203fb4d297c77acb5f0f72"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-Cycle@1.12-1",
+      "type": "library",
+      "version": "1.12-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
